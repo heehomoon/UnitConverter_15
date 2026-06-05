@@ -38,10 +38,10 @@ docs/PRD.md → docs/TEST_PLAN.md → tests/** → src/**
 
 | RED ID | Given | Then (Expected RED) | Canonical TC | Req | Layer | 테스트 파일 | 상태 |
 |--------|-------|---------------------|--------------|-----|-------|-------------|------|
-| **U-IN-01** | `""` | 형식 오류 메시지, 변환 없음 | TC-FR-05 | FR-05 | boundary | `tests/boundary/test_u_in_01.py` | red |
-| **U-IN-02** | `meter` (콜론 없음) | 형식 오류, 변환 없음 | TC-FR-05 | FR-05 | boundary | `tests/boundary/test_u_in_02.py` | red |
-| **U-IN-03** | `meter:-1` | 음수 거부, 변환 없음 | TC-FR-04 | FR-04 | boundary | `tests/boundary/test_u_in_03.py` | red |
-| **U-OUT-01** | `meter:2.5` | **3줄 이상** table 출력 (스켈레톤) | TC-FR-02 | FR-02 | boundary | `tests/boundary/test_u_out_01.py` | red |
+| **U-IN-01** | `""` | 형식 오류 메시지, 변환 없음 | TC-FR-05 | FR-05 | boundary | `tests/boundary/test_u_in_01.py` | green |
+| **U-IN-02** | `meter` (콜론 없음) | 형식 오류, 변환 없음 | TC-FR-05 | FR-05 | boundary | `tests/boundary/test_u_in_02.py` | green |
+| **U-IN-03** | `meter:-1` | 음수 거부, 변환 없음 | TC-FR-04 | FR-04 | boundary | `tests/boundary/test_u_in_03.py` | green |
+| **U-OUT-01** | `meter:2.5` | **3줄 이상** table 출력 (스켈레톤) | TC-FR-02 | FR-02 | boundary | `tests/boundary/test_u_out_01.py` | green |
 
 ---
 
@@ -49,11 +49,11 @@ docs/PRD.md → docs/TEST_PLAN.md → tests/** → src/**
 
 | RED ID | 함수(논리) | Given / Then (Expected RED) | Canonical TC | Req | Layer | 테스트 파일 | 상태 |
 |--------|------------|----------------------------|--------------|-----|-------|-------------|------|
-| **D-CNV-01** | `to_meter` | `1 feet` → `≈0.3048` m (±ε) | TC-FR-02 | FR-02 | entity | `tests/entity/test_d_cnv_01.py` | red |
-| **D-CNV-02** | `convert_all` | `2.5 m` → feet `≈8.20210` (**5자리**, RED 설계표) | TC-FR-02 | FR-02 | entity | `tests/entity/test_d_cnv_02.py` | red |
-| **D-CNV-03** | `convert_all` | feet→yard, **meter 경유 일치** | TC-FR-02 | FR-02 | entity | `tests/entity/test_d_cnv_03.py` | red |
-| **D-REG-01** | `register` | cubit `0.4572` m 등록 → 변환 가능 | TC-EXT-02 | EXT-02 | entity | `tests/entity/test_d_reg_01.py` | red |
-| **D-CFG-01** | `load` (json) | 깨진 파일 → `ConfigError`, 변환 없음 | TC-EXT-01 | EXT-01 | control | `tests/control/test_d_cfg_01.py` | red |
+| **D-CNV-01** | `to_meter` | `1 feet` → `≈0.3048` m (±ε) | TC-FR-02 | FR-02 | entity | `tests/entity/test_d_cnv_01.py` | green |
+| **D-CNV-02** | `convert_all` | `2.5 m` → feet `≈8.20210` (**5자리**, RED 설계표) | TC-FR-02 | FR-02 | entity | `tests/entity/test_d_cnv_02.py` | green |
+| **D-CNV-03** | `convert_all` | feet→yard, **meter 경유 일치** | TC-FR-02 | FR-02 | entity | `tests/entity/test_d_cnv_03.py` | green |
+| **D-REG-01** | `register` | cubit `0.4572` m 등록 → 변환 가능 | TC-EXT-02 | EXT-02 | entity | `tests/entity/test_d_reg_01.py` | green |
+| **D-CFG-01** | `load` (json) | 깨진 파일 → `ConfigError`, 변환 없음 | TC-EXT-01 | EXT-01 | control | `tests/control/test_d_cfg_01.py` | green |
 
 > **OQ-1:** D-CNV-02는 RED 설계표 **5자리** (`8.20210`). U-OUT-01·전체 TC-FR-02 통합 시 PRD §7.1 **4자리** (`8.2021`)와 정렬 — GREEN 전 TEST_PLAN·PRD §7.1 중 하나로 통일.
 

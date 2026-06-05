@@ -24,7 +24,8 @@ UnitConverter_15 Cursor 세션별 **작업 정리(Report)** 와 `prompting/` **E
 | E | 05 | `/red-skeleton` ready RED 일괄 (11건) |
 | F | 06 | 슬라이드 RED 9건 정렬 · 문서 동기화 |
 | G | 07 | `/tdd-green` Cursor Command |
-| H | 08 | `/tdd-green` RED 보강 · D-CNV-01 GREEN 착수 |
+| H | 08 | `/tdd-green` RED 보강 · D-CNV-01 GREEN 착수 (미완) |
+| I | 09 | 슬라이드 RED **9건 일괄 GREEN** |
 
 ## 현재 목록
 
@@ -37,11 +38,12 @@ UnitConverter_15 Cursor 세션별 **작업 정리(Report)** 와 `prompting/` **E
 | 05 | [05-red-skeleton-all-ready-red.md](./05-red-skeleton-all-ready-red.md) | [prompting/05-…](../prompting/05-unit-converter-red-skeleton-all-ready-red.md) | RED skeleton 11건 |
 | 06 | [06-slide-red-scope-alignment.md](./06-slide-red-scope-alignment.md) | [prompting/06-…](../prompting/06-unit-converter-slide-red-scope-alignment.md) | 슬라이드 9건 정렬 |
 | 07 | [07-tdd-green-command.md](./07-tdd-green-command.md) | [prompting/07-…](../prompting/07-unit-converter-tdd-green-command.md) | `/tdd-green` Command |
-| 08 | [08-tdd-green-red-reinforcement-d-cnv-01.md](./08-tdd-green-red-reinforcement-d-cnv-01.md) | [prompting/08-…](../prompting/08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md) | RED 보강 · D-CNV-01 GREEN |
+| 08 | [08-tdd-green-red-reinforcement-d-cnv-01.md](./08-tdd-green-red-reinforcement-d-cnv-01.md) | [prompting/08-…](../prompting/08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md) | RED 보강 · D-CNV-01 GREEN (미완) |
+| 09 | [09-green-all-nine-red-ids.md](./09-green-all-nine-red-ids.md) | [prompting/09-…](../prompting/09-unit-converter-green-all-nine-red-ids.md) | 슬라이드 RED 9건 일괄 GREEN |
 
 ## 다음 Export 시
 
 1. `Report/` · `prompting/` 에서 `NN` 최대값 확인
 2. `NN+1` 로 Report · Transcript 쌍 생성
 3. 본 README · `prompting/README.md` 목록 갱신
-4. Part H 이후 본선 세션은 **Part I** … 순서 부여
+4. Part I 이후 본선 세션은 **Part J** … 순서 부여
