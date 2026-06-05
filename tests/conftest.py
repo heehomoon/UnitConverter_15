@@ -1,0 +1,10 @@
+import pytest
+
+
+@pytest.fixture
+def unit_ratios():
+    return {
+        "meter": 1.0,
+        "feet": 3.28084,
+        "yard": 1.09361,
+    }

@@ -17,6 +17,7 @@
 | 01 | [01-unit-converter-prd-mom-test-architecture.md](./01-unit-converter-prd-mom-test-architecture.md) | 시드 분석, Mom Test, PRD, 테스트 추적표, 아키텍처, `docs/PRD.md` |
 | 02 | [02-unit-converter-session3-ecb-tdd-control.md](./02-unit-converter-session3-ecb-tdd-control.md) | Harness, rules, docs, Skill, Command, ID, 세션3, Dual-Track RED TEST_PLAN 재설계 |
 | 03 | [03-unit-converter-red-test-plan-dual-track.md](./03-unit-converter-red-test-plan-dual-track.md) | `/red-test-plan` D-CNV-01 (Logic) · U-IN-04 (UI) RED 설계표, Export |
+| 04 | [04-unit-converter-red-skeleton-d-cnv-01.md](./04-unit-converter-red-skeleton-d-cnv-01.md) | `/red-skeleton` D-CNV-01 RED 스켈레톤, conftest, pytest 1 failed, Export |
 
 ## 다음 Export 시
 
