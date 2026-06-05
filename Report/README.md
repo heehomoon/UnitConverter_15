@@ -26,6 +26,7 @@ UnitConverter_15 Cursor 세션별 **작업 정리(Report)** 와 `prompting/` **E
 | G | 07 | `/tdd-green` Cursor Command |
 | H | 08 | `/tdd-green` RED 보강 · D-CNV-01 GREEN 착수 (미완) |
 | I | 09 | 슬라이드 RED **9건 일괄 GREEN** |
+| J | 10 | GREEN 재검증 · **U-OUT-01 Golden Master** |
 
 ## 현재 목록
 
@@ -40,10 +41,11 @@ UnitConverter_15 Cursor 세션별 **작업 정리(Report)** 와 `prompting/` **E
 | 07 | [07-tdd-green-command.md](./07-tdd-green-command.md) | [prompting/07-…](../prompting/07-unit-converter-tdd-green-command.md) | `/tdd-green` Command |
 | 08 | [08-tdd-green-red-reinforcement-d-cnv-01.md](./08-tdd-green-red-reinforcement-d-cnv-01.md) | [prompting/08-…](../prompting/08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md) | RED 보강 · D-CNV-01 GREEN (미완) |
 | 09 | [09-green-all-nine-red-ids.md](./09-green-all-nine-red-ids.md) | [prompting/09-…](../prompting/09-unit-converter-green-all-nine-red-ids.md) | 슬라이드 RED 9건 일괄 GREEN |
+| 10 | [10-green-golden-master-u-out-01.md](./10-green-golden-master-u-out-01.md) | [prompting/10-…](../prompting/10-unit-converter-green-golden-master-u-out-01.md) | U-OUT-01 Golden Master |
 
 ## 다음 Export 시
 
 1. `Report/` · `prompting/` 에서 `NN` 최대값 확인
 2. `NN+1` 로 Report · Transcript 쌍 생성
 3. 본 README · `prompting/README.md` 목록 갱신
-4. Part I 이후 본선 세션은 **Part J** … 순서 부여
+4. Part J 이후 본선 세션은 **Part K** … 순서 부여

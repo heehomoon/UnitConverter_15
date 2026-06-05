@@ -24,7 +24,9 @@
 | 05 | [05-unit-converter-red-skeleton-all-ready-red.md](./05-unit-converter-red-skeleton-all-ready-red.md) | `/red-skeleton` 나머지 ready RED 10건 일괄, pytest 11 failed, Export |
 | 06 | [06-unit-converter-slide-red-scope-alignment.md](./06-unit-converter-slide-red-scope-alignment.md) | 슬라이드 RED表 9건 범위 정렬, tests·TEST_PLAN·Skill 동기화, Export |
 | 07 | [07-unit-converter-tdd-green-command.md](./07-unit-converter-tdd-green-command.md) | `/tdd-green` Cursor Command 설계·작성, Export |
-| 08 | [08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md](./08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md) | `/tdd-green` RED 보강 규칙 + D-CNV-01 GREEN 착수 (import 미완), Export |
+| 08 | [08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md](./08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md) | `/tdd-green` RED 보강 + D-CNV-01 GREEN 착수 (import 미완), Export |
+| 09 | [09-unit-converter-green-all-nine-red-ids.md](./09-unit-converter-green-all-nine-red-ids.md) | 슬라이드 RED 9건 일괄 GREEN, pytest 9 passed, Export |
+| 10 | [10-unit-converter-green-golden-master-u-out-01.md](./10-unit-converter-green-golden-master-u-out-01.md) | GREEN 재검증 + U-OUT-01 Golden Master, Export |
 
 ## 다음 Export 시
 

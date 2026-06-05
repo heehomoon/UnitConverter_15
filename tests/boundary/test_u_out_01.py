@@ -1,3 +1,12 @@
+import sys
+from pathlib import Path
+
+_tests_root = Path(__file__).resolve().parents[1]
+if str(_tests_root) not in sys.path:
+    sys.path.insert(0, str(_tests_root))
+
+from _approval import approve
+
 from boundary.formatter import format_table
 
 
@@ -13,3 +22,6 @@ def test_u_out_01_table_output(valid_meter_input, unit_ratios):
     # Then: 3줄 이상 table 출력 (모든 등록 단위)
     lines = [line for line in output.splitlines() if line.strip()]
     assert len(lines) >= 3
+
+    golden_path = _tests_root / "golden" / "u_out_01_meter_2_5_table.approved.txt"
+    approve(output, golden_path)
