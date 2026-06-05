@@ -1,0 +1,89 @@
+# UnitConverter_01 — Python CLI 길이 단위 변환기
+
+
+
+## 도메인
+
+- 입력: `{unit}:{value}` (예: `meter:2.5`), `split(':', 1)`. 기본 단위: meter, feet, yard. 기준: meter.
+
+- 비율: 1 meter = 3.28084 feet, 1 meter = 1.09361 yard. feet↔yard는 meter 경유. 직접 비율 상수 금지.
+
+- FR-02: 입력 1건 → 등록된 모든 단위 결과. 오류 시 변환 0건(음수·형식·미등록 단위).
+
+- P1: JSON/YAML 설정, 런타임 등록, `--format table|json|csv`(기본 table).
+
+
+
+## ECB 아키텍처
+
+- 의존: boundary → control → entity. control→boundary, entity→(boundary|control) import 금지.
+
+- entity: I/O 금지(input/print/파일). boundary: 변환 공식·비율 정의 금지. control: 조율만, 변환식 직접 구현 금지.
+
+- UnitRegistry 단일 관리, "1 meter = N unit". if-else 단위 분기 금지.
+
+
+
+## 테스트 ID (TC-FR-* = 정본, RED ID = Dual-Track 별칭)
+
+- **정본(Canonical)**: PRD `TC-{ReqID}`. 테스트 주석·`docs/TEST_PLAN.md`에 **TC-* 필수**.
+- **RED ID**: UI `U-IN-*`/`U-OUT-*`/`U-FMT-*`, Logic `D-CNV-*`/`D-REG-*`/`D-CFG-*`/`D-NFR-*`. **TC-*와 N:1 가능** (예: D-CNV-01~03 → TC-FR-02).
+- 매핑·상태·RED 순서: `docs/TEST_PLAN.md`.
+- 파일: `tests/boundary/test_u_{in,out,fmt}_*.py`, `tests/entity/test_d_cnv_*.py`, `tests/control/test_d_{cfg,nfr}_*.py`.
+- 선언 예: `Phase=RED, Layer=entity, Track=Logic, Req=FR-02, TC=TC-FR-02, RED ID=D-CNV-02`
+
+
+
+## Dual-Track
+
+- Logic (entity/control): Domain·Registry·Converter Mock 금지, I/O 금지.
+
+- UI (boundary): stdin/stdout/subprocess·control Mock 허용. entity Mock으로 BR-01 검증 우회 금지.
+
+- 순서: Logic Track(P0) → UI Track. P0 완료 전 P1(EXT) RED 금지.
+
+
+
+## Open Questions (PRD §7, §7.1)
+
+- **RED 차단**: OQ-3, OQ-4 — PRD §7.1·TEST_PLAN `blocked` TC-EXT-01/02.
+
+- **RED 허용**: OQ-1→4자리+approx rel=1e-4, OQ-2→동일 단위 줄, OQ-5→P0 argv만.
+
+- OQ·TC 변경 시 PRD §7.1·TEST_PLAN 동시 갱신.
+
+
+
+## TDD Phase 게이트 (pytest)
+
+- **RED**: `tests/**/test_*`만 추가·수정. `src/**` 비즈니스 구현 금지. 대상 TC **실패 확인** 후 GREEN.
+
+- **GREEN**: `src/**` 최소 구현. **`tests/**` 수정 금지**. 대상 TC + 기존 TC 통과.
+
+- **REFACTOR**: 동작·테스트 불변, 구조만 개선. Phase 종료마다 `python -m pytest` 실행·결과 보고.
+
+- assert 완화·skip·xfail 금지. 기대값 변경으로 실패 덮기 금지. 소수: pytest.approx.
+
+- 테스트 주석: `# TC-FR-02 | FR-02 | Given … Then …`
+
+
+
+## Rule vs Hook
+
+- **Rule(본 파일)**: 무엇을/하지 말아야 하는지(헌법). Phase 게이트·ID·OQ·ECB 정의.
+
+- **Hook(`.cursor/hooks.json`, 미구현)**: 자동 감시(CCTV)—RED中 src 편집 차단, GREEN中 tests 편집 차단, afterFileEdit→pytest, 설정파일 변경→EXT-01 회귀, snapshot 갱신·사용자 미승인 차단.
+
+- Rule과 Hook 중복 시: Rule=정책, Hook=강제. Golden Master/snapshot 갱신은 **사용자 명시 승인** 전 금지.
+
+
+
+## 설계·추적
+
+- OCP·SRP: 파싱/Registry/Converter/Formatter/ConfigLoader 분리.
+
+- PRD → TEST_PLAN → Code. TC 추가·변경 시 PRD §12·§7.1·TEST_PLAN 동시 갱신.
+
+- git commit은 사용자 명시 요청 시만. 한국어 답변. 코드 전 Phase/Layer/Track/Req/TC/RED ID 선언. 파일 목록 선요약.
+
+

@@ -15,6 +15,7 @@
 | # | 파일 | 주제 |
 |---|------|------|
 | 01 | [01-unit-converter-prd-mom-test-architecture.md](./01-unit-converter-prd-mom-test-architecture.md) | 시드 분석, Mom Test, PRD, 테스트 추적표, 아키텍처, `docs/PRD.md` |
+| 02 | [02-unit-converter-session3-ecb-tdd-control.md](./02-unit-converter-session3-ecb-tdd-control.md) | Harness, rules, docs, Skill, Command, ID, 세션3, Dual-Track RED TEST_PLAN 재설계 |
 
 ## 다음 Export 시
 
