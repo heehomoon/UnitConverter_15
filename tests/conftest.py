@@ -11,18 +11,13 @@ def unit_ratios():
 
 
 @pytest.fixture
-def inch_meter_ratio():
-    return 0.0254
+def cubit_meter_ratio():
+    return 0.4572
 
 
 @pytest.fixture
 def valid_meter_input():
     return "meter:2.5"
-
-
-@pytest.fixture
-def valid_feet_input():
-    return "feet:1"
 
 
 @pytest.fixture
@@ -41,5 +36,5 @@ def negative_input():
 
 
 @pytest.fixture
-def unregistered_input():
-    return "cubit:1"
+def broken_json_content():
+    return "{ invalid json"

@@ -19,6 +19,7 @@
 | 03 | [03-unit-converter-red-test-plan-dual-track.md](./03-unit-converter-red-test-plan-dual-track.md) | `/red-test-plan` D-CNV-01 (Logic) · U-IN-04 (UI) RED 설계표, Export |
 | 04 | [04-unit-converter-red-skeleton-d-cnv-01.md](./04-unit-converter-red-skeleton-d-cnv-01.md) | `/red-skeleton` D-CNV-01 RED 스켈레톤, conftest, pytest 1 failed, Export |
 | 05 | [05-unit-converter-red-skeleton-all-ready-red.md](./05-unit-converter-red-skeleton-all-ready-red.md) | `/red-skeleton` 나머지 ready RED 10건 일괄, pytest 11 failed, Export |
+| 06 | [06-unit-converter-slide-red-scope-alignment.md](./06-unit-converter-slide-red-scope-alignment.md) | 슬라이드 RED表 9건 범위 정렬, tests·TEST_PLAN·Skill 동기화, Export |
 
 ## 다음 Export 시
 

@@ -58,8 +58,8 @@ UnitConverter_01에서 ECB(boundary → control → entity) 구조로 RED → GR
 
 | Track | 대상 Layer | 테스트 ID | Mock 허용 여부 | 예시 |
 |-------|------------|-----------|----------------|------|
-| **Logic** | entity, control | `D-CNV-*`, `D-REG-*`, `D-CFG-*`, `D-NFR-*` (정본 `TC-*`) | **Domain Mock 금지** | `tests/entity/test_d_cnv_02.py` |
-| **UI** | boundary | `U-IN-*`, `U-OUT-*`, `U-FMT-*` (정본 `TC-*`) | **CLI/Input/Output Mock 허용** | `tests/boundary/test_u_in_04.py` |
+| **Logic** | entity, control | `D-CNV-*`, `D-REG-*`, `D-CFG-*` (정본 `TC-*`) | **Domain Mock 금지** | `tests/entity/test_d_cnv_02.py` |
+| **UI** | boundary | `U-IN-*`, `U-OUT-*` (정본 `TC-*`) | **CLI/Input/Output Mock 허용** | `tests/boundary/test_u_in_01.py` |
 
 - Logic: I/O 없이 실행. entity Mock으로 BR-01 검증 우회 **금지**.
 - UI: boundary 중심. control Mock 가능. **변환 결과를 Mock 고정해 domain 검증 생략 금지**.

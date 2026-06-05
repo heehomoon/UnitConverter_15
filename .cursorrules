@@ -27,9 +27,9 @@
 ## 테스트 ID (TC-FR-* = 정본, RED ID = Dual-Track 별칭)
 
 - **정본(Canonical)**: PRD `TC-{ReqID}`. 테스트 주석·`docs/TEST_PLAN.md`에 **TC-* 필수**.
-- **RED ID**: UI `U-IN-*`/`U-OUT-*`/`U-FMT-*`, Logic `D-CNV-*`/`D-REG-*`/`D-CFG-*`/`D-NFR-*`. **TC-*와 N:1 가능** (예: D-CNV-01~03 → TC-FR-02).
+- **RED ID**: UI `U-IN-*`/`U-OUT-*`, Logic `D-CNV-*`/`D-REG-*`/`D-CFG-*`. **슬라이드 Dual-Track RED表 9건** = `docs/TEST_PLAN.md` 현재 범위. **TC-*와 N:1 가능** (예: D-CNV-01~03 → TC-FR-02).
 - 매핑·상태·RED 순서: `docs/TEST_PLAN.md`.
-- 파일: `tests/boundary/test_u_{in,out,fmt}_*.py`, `tests/entity/test_d_cnv_*.py`, `tests/control/test_d_{cfg,nfr}_*.py`.
+- 파일: `tests/boundary/test_u_{in,out}_*.py`, `tests/entity/test_d_{cnv,reg}_*.py`, `tests/control/test_d_cfg_*.py`.
 - 선언 예: `Phase=RED, Layer=entity, Track=Logic, Req=FR-02, TC=TC-FR-02, RED ID=D-CNV-02`
 
 
@@ -46,7 +46,7 @@
 
 ## Open Questions (PRD §7, §7.1)
 
-- **RED 차단**: OQ-3, OQ-4 — PRD §7.1·TEST_PLAN `blocked` TC-EXT-01/02.
+- **RED 차단**: OQ-3, OQ-4 — PRD §7.1·TEST_PLAN 범위外 항목.
 
 - **RED 허용**: OQ-1→4자리+approx rel=1e-4, OQ-2→동일 단위 줄, OQ-5→P0 argv만.
 
