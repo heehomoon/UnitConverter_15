@@ -7,12 +7,17 @@ _DEFAULT_RATIOS: dict[str, float] = {
 _ratios: dict[str, float] = dict(_DEFAULT_RATIOS)
 
 
+def _units_per_meter_from_meters_per_unit(meters_per_unit: float) -> float:
+    """Convert 1 unit = N meters into 1 meter = N units."""
+    return 1.0 / meters_per_unit
+
+
 def get_ratios() -> dict[str, float]:
     return dict(_ratios)
 
 
 def register(name: str, meters_per_unit: float) -> None:
-    _ratios[name] = 1.0 / meters_per_unit
+    _ratios[name] = _units_per_meter_from_meters_per_unit(meters_per_unit)
 
 
 def reset_registry() -> None:
