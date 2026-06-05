@@ -4,7 +4,7 @@
 
 | 항목 | 내용 |
 |------|------|
-| **문서 버전** | 1.2 |
+| **문서 버전** | 1.3 |
 | **기준 문서** | `README.md`, UnitConverter_STEP1 Mom Test, PRD Summary 슬라이드, PRD→테스트 추적표, 목표 아키텍처 슬라이드 |
 | **제품 범위** | 길이 단위 변환 CLI (`unit_converter`) |
 | **작성 목적** | PRD·테스트·아키텍처에서 추적 가능한 요구사항 정의 (구현 방법 제외) |
@@ -174,6 +174,27 @@ python -m unit_converter "meter:2.5"
 | OQ-3 | 동적 등록 **CLI 문법** | EXT-02 |
 | OQ-4 | 설정 파일 vs 런타임 등록 **우선순위** | EXT-01, EXT-02 |
 | OQ-5 | 대화형 `input()` 입력 **필수 여부** (README 시드 호환) | CLI 범위 |
+
+### 7.1 확정 가정 및 RED 게이트 (구현·테스트용)
+
+> OQ 변경 시 본 절과 `docs/TEST_PLAN.md` 상태 열을 동시 갱신한다.
+
+**확정 가정 (RED 허용)**
+
+| OQ | SPEC 가정 | 영향 TC |
+|----|-----------|---------|
+| OQ-1 | **소수 4자리** (예: feet `8.2021`). `pytest.approx(..., rel=1e-4)` | TC-FR-02 |
+| OQ-2 | **동일 단위 줄 포함** (`2.5 meter = 2.5 meter`) | TC-FR-02, TC-EXT-03 |
+| OQ-5 | **P0는 argv만** (`python -m unit_converter "meter:2.5"`). `input()` 대화형은 P0 Non-goal | TC-FR-01 |
+
+**RED 차단 (본 절·TEST_PLAN 확정 전)**
+
+| OQ | 차단 TC | 해소 조건 |
+|----|---------|-----------|
+| OQ-3 | TC-EXT-02 | 등록 API/CLI 문법 명시 |
+| OQ-4 | TC-EXT-01, TC-EXT-02 | 설정 vs 런타임 등록 우선순위 명시 |
+
+**우선순위:** P0(FR-01~05, NFR-01~03) green 전 EXT RED 금지.
 
 ---
 
@@ -398,6 +419,7 @@ flowchart LR
 | 1.0 | 2026-06-05 | 초안 (README, Mom Test, PRD Summary) |
 | 1.1 | 2026-06-05 | §12 PRD→테스트 추적표 |
 | 1.2 | 2026-06-05 | §13 목표 아키텍처, Track A/B, §14 DoD, `docs/PRD.md` 생성 |
+| 1.3 | 2026-06-05 | §7.1 OQ 가정·RED 게이트; docs 통합(`TEST_PLAN.md`) |
 
 ---
 
