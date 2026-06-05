@@ -28,6 +28,7 @@ UnitConverter_15 Cursor 세션별 **작업 정리(Report)** 와 `prompting/` **E
 | I | 09 | 슬라이드 RED **9건 일괄 GREEN** |
 | J | 10 | GREEN 재검증 · **U-OUT-01 Golden Master** |
 | K | 11 | **PyQt6 GUI · 스모크 테스트** |
+| L | 12 | **Refactor 진입 전 코드 스멜 리뷰** |
 
 ## 현재 목록
 
@@ -44,10 +45,11 @@ UnitConverter_15 Cursor 세션별 **작업 정리(Report)** 와 `prompting/` **E
 | 09 | [09-green-all-nine-red-ids.md](./09-green-all-nine-red-ids.md) | [prompting/09-…](../prompting/09-unit-converter-green-all-nine-red-ids.md) | 슬라이드 RED 9건 일괄 GREEN |
 | 10 | [10-green-golden-master-u-out-01.md](./10-green-golden-master-u-out-01.md) | [prompting/10-…](../prompting/10-unit-converter-green-golden-master-u-out-01.md) | U-OUT-01 Golden Master |
 | 11 | [11-pyqt-smoke-tests.md](./11-pyqt-smoke-tests.md) | [prompting/11-…](../prompting/11-unit-converter-pyqt-smoke-tests.md) | PyQt6 GUI · 스모크 테스트 |
+| 12 | [12-refactor-code-smell-review.md](./12-refactor-code-smell-review.md) | [prompting/12-…](../prompting/12-unit-converter-refactor-code-smell-review.md) | Refactor 진입 전 코드 스멜 리뷰 |
 
 ## 다음 Export 시
 
 1. `Report/` · `prompting/` 에서 `NN` 최대값 확인
 2. `NN+1` 로 Report · Transcript 쌍 생성
 3. 본 README · `prompting/README.md` 목록 갱신
-4. Part K 이후 본선 세션은 **Part L** … 순서 부여
+4. Part L 이후 본선 세션은 **Part M** … 순서 부여

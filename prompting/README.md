@@ -28,6 +28,7 @@
 | 09 | [09-unit-converter-green-all-nine-red-ids.md](./09-unit-converter-green-all-nine-red-ids.md) | 슬라이드 RED 9건 일괄 GREEN, pytest 9 passed, Export |
 | 10 | [10-unit-converter-green-golden-master-u-out-01.md](./10-unit-converter-green-golden-master-u-out-01.md) | GREEN 재검증 + U-OUT-01 Golden Master, Export |
 | 11 | [11-unit-converter-pyqt-smoke-tests.md](./11-unit-converter-pyqt-smoke-tests.md) | PyQt6 GUI + pytest-qt 스모크 3건, Export |
+| 12 | [12-unit-converter-refactor-code-smell-review.md](./12-unit-converter-refactor-code-smell-review.md) | REFACTOR 전 스멜 리뷰, Change Budget 후보, Export |
 
 ## 다음 Export 시
 
