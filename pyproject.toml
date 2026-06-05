@@ -3,11 +3,26 @@ name = "unit-converter"
 version = "0.0.0"
 requires-python = ">=3.10"
 
+[project.scripts]
+unit-converter-gui = "boundary.gui.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
 [dependency-groups]
 dev = [
     "pytest>=8.0",
+    "pytest-qt>=4.4",
+    "PyQt6>=6.6",
 ]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+markers = [
+    "smoke: PyQt GUI smoke tests (launch and basic interaction)",
+]

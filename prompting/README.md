@@ -27,6 +27,7 @@
 | 08 | [08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md](./08-unit-converter-tdd-green-red-reinforcement-d-cnv-01.md) | `/tdd-green` RED 보강 + D-CNV-01 GREEN 착수 (import 미완), Export |
 | 09 | [09-unit-converter-green-all-nine-red-ids.md](./09-unit-converter-green-all-nine-red-ids.md) | 슬라이드 RED 9건 일괄 GREEN, pytest 9 passed, Export |
 | 10 | [10-unit-converter-green-golden-master-u-out-01.md](./10-unit-converter-green-golden-master-u-out-01.md) | GREEN 재검증 + U-OUT-01 Golden Master, Export |
+| 11 | [11-unit-converter-pyqt-smoke-tests.md](./11-unit-converter-pyqt-smoke-tests.md) | PyQt6 GUI + pytest-qt 스모크 3건, Export |
 
 ## 다음 Export 시
 
