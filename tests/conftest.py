@@ -1,5 +1,14 @@
 import pytest
 
+from entity.registry import reset_registry
+
+
+@pytest.fixture(autouse=True)
+def _isolate_registry():
+    reset_registry()
+    yield
+    reset_registry()
+
 
 @pytest.fixture
 def unit_ratios():

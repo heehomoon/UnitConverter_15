@@ -1,4 +1,3 @@
-from PyQt6.QtCore import Qt
 from PyQt6.QtWidgets import (
     QLabel,
     QLineEdit,
@@ -11,14 +10,11 @@ from PyQt6.QtWidgets import (
 
 from boundary.formatter import format_table
 from boundary.parser import FormatError, NegativeValueError
+from entity.registry import get_ratios
 
 
 def default_unit_ratios() -> dict[str, float]:
-    return {
-        "meter": 1.0,
-        "feet": 3.28084,
-        "yard": 1.09361,
-    }
+    return get_ratios()
 
 
 class MainWindow(QMainWindow):
