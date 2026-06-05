@@ -29,6 +29,7 @@
 | 10 | [10-unit-converter-green-golden-master-u-out-01.md](./10-unit-converter-green-golden-master-u-out-01.md) | GREEN 재검증 + U-OUT-01 Golden Master, Export |
 | 11 | [11-unit-converter-pyqt-smoke-tests.md](./11-unit-converter-pyqt-smoke-tests.md) | PyQt6 GUI + pytest-qt 스모크 3건, Export |
 | 12 | [12-unit-converter-refactor-code-smell-review.md](./12-unit-converter-refactor-code-smell-review.md) | REFACTOR 전 스멜 리뷰, Change Budget 후보, Export |
+| 13 | [13-unit-converter-refactor-duplicated-code-ssot.md](./13-unit-converter-refactor-duplicated-code-ssot.md) | Safe REFACTOR 3단계, 비율 SSOT, Golden 유지, Export |
 
 ## 다음 Export 시
 
