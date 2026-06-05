@@ -18,6 +18,7 @@
 | 02 | [02-unit-converter-session3-ecb-tdd-control.md](./02-unit-converter-session3-ecb-tdd-control.md) | Harness, rules, docs, Skill, Command, ID, 세션3, Dual-Track RED TEST_PLAN 재설계 |
 | 03 | [03-unit-converter-red-test-plan-dual-track.md](./03-unit-converter-red-test-plan-dual-track.md) | `/red-test-plan` D-CNV-01 (Logic) · U-IN-04 (UI) RED 설계표, Export |
 | 04 | [04-unit-converter-red-skeleton-d-cnv-01.md](./04-unit-converter-red-skeleton-d-cnv-01.md) | `/red-skeleton` D-CNV-01 RED 스켈레톤, conftest, pytest 1 failed, Export |
+| 05 | [05-unit-converter-red-skeleton-all-ready-red.md](./05-unit-converter-red-skeleton-all-ready-red.md) | `/red-skeleton` 나머지 ready RED 10건 일괄, pytest 11 failed, Export |
 
 ## 다음 Export 시
 
