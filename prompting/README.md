@@ -1,0 +1,23 @@
+# Prompting / Export Transcripts
+
+이 폴더에는 Cursor 세션에서 **Export Transcript** 한 프롬프트·대화 요약을 저장합니다.
+
+## 파일 명명 규칙
+
+| 항목 | 규칙 |
+|------|------|
+| 접두 번호 | `01`, `02`, `03`, … (2자리, 세션 추가 시 +1) |
+| 파일명 | `NN-{주제-키워드}.md` |
+| 예시 | `01-unit-converter-prd-mom-test-architecture.md` |
+
+## 현재 목록
+
+| # | 파일 | 주제 |
+|---|------|------|
+| 01 | [01-unit-converter-prd-mom-test-architecture.md](./01-unit-converter-prd-mom-test-architecture.md) | 시드 분석, Mom Test, PRD, 테스트 추적표, 아키텍처, `docs/PRD.md` |
+
+## 다음 Export 시
+
+1. `prompting/` 에 기존 `NN` 최대값 확인
+2. `NN+1` 로 새 markdown 생성
+3. 본 README 「현재 목록」 테이블에 한 줄 추가
